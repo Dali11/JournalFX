@@ -1,8 +1,13 @@
+import Home from '@/components/Home'
 import React from 'react'
 
 const HomePage = () => {
   return (
-    <div className='text-3xl text-white text-center'>HomePage</div>
+    <div className='text-white text-center'>
+
+      {/* HOMEPAGE */}
+      <Home />
+    </div>
   )
 }
 
