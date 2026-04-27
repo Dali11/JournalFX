@@ -11,7 +11,7 @@ export default function RootLayout({
   children : React.ReactNode
 }) {
   return (
-    <html lang="en" className={cn("font-sans dark", geist.variable)}>
+    <html lang="en" className={cn("font-sans dark", "font-sans", geist.variable)}>
            <body>
              
         {children}
