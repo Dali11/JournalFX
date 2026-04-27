@@ -84,7 +84,7 @@
 }
 
 .dark {
-  --background: oklch(0.09693 0.00001 271.152);
+  --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
   --card-foreground: oklch(0.985 0 0);
@@ -145,6 +145,28 @@
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
+    @apply font-sans; 
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .card-hover {
+    transition: box-shadow 0.3s ease;
+  }
+
+  .card-hover:hover {
+    box-shadow: 0 0 30px rgba(253, 212, 88, 0.3);
+  }
+
+  
+}
+
+@layer utilities {
+  .form-input {
+    @apply h-12 lg:w-[450px] px-2 py-2 text-white text-base placeholder:text-gray-500 border-gray-600 bg-gray-800 rounded-lg focus:!border-yellow-500 focus:ring-0;
+  }
+  .yellow-btn {
+    @apply inline-flex bg-yellow-500 text-gray-900 font-medium px-8 py-5 rounded-lg cursor-pointer hover:bg-yellow-600 transition-colors duration-300 ;
   }
 }
